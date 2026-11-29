@@ -17,7 +17,7 @@ Experiments are designed and analyzed together with AI; running the experiments 
 | Report | Topic | Results folder | Script version |
 | --- | --- | --- | --- |
 | Report 001 | [Changing the GPU (RTX 3070 → RTX 5070 Ti)](https://blog.naver.com/seraph7488/224487051256) · [Reddit discussion](https://www.reddit.com/r/comfyui/comments/1y3ji29/) | `frostlab_results/Report 001` | v1.0 (3070), v1.1 (5070 Ti) |
-| Report 002 | Raising only the pixel count (in preparation) | | v1.2 |
+| Report 002 | [Increasing only the resolution (SD1.5, 512 → 1536)](https://blog.naver.com/seraph7488/224496721959) | `frostlab_results/Report 002` | v1.2 |
 | Report 003 | Changing only the aspect ratio (in preparation) | | v1.2 |
 
 ## Folder structure
