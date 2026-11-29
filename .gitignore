@@ -13,3 +13,6 @@ __pycache__/
 
 # 블로그 업로드용 이미지 - 개인 사진이 섞여 있어 공개하지 않는다
 blog_images/
+
+# Reddit 업로드용 영문 이미지 - figures에 있는 영문판의 사본이라 저장소에 두 번 올리지 않는다
+reddit_images/
