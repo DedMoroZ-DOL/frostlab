@@ -18,7 +18,7 @@ AI와 함께 설계하고 분석하며, 실험과 판단은 사람이 합니다.
 | --- | --- | --- | --- |
 | Report 001 | [그래픽카드를 바꾸면 (RTX 3070 → RTX 5070 Ti)](https://blog.naver.com/seraph7488/224487051256) · [레딧 토론(영문)](https://www.reddit.com/r/comfyui/comments/1y3ji29/) | `frostlab_results/Report 001` | v1.0 (3070), v1.1 (5070 Ti) |
 | Report 002 | [해상도만 키우면 (SD1.5, 512 → 1536)](https://blog.naver.com/seraph7488/224496721959) | `frostlab_results/Report 002` | v1.2 |
-| Report 003 | 비율만 바꾸면 (준비 중) | | v1.2 |
+| Report 003 | [비율만 바꾸면 (SD1.5, 픽셀 수 고정)](https://blog.naver.com/seraph7488/224505894021) | `frostlab_results/Report 003` | v1.2 |
 
 ## 폴더 구조
 
