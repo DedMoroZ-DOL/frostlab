@@ -6,7 +6,7 @@
 
 내 PC에서 생성형 이미지 AI(ComfyUI)를 직접 돌리고, 변수를 하나씩만 바꿔 가며 결과를 데이터로 기록하는 실증 블로그의 측정 코드와 결과 저장소입니다.
 
-- 블로그: [Frost Lab (네이버 블로그)](https://blog.naver.com/seraph7488)
+- 블로그: [Frost Lab (네이버 블로그)](https://blog.naver.com/frostlab_dedmoroz)
 - 작성자: DedMoroZ
 - 레딧: [u/Frostlab_DedMoroZ](https://www.reddit.com/user/Frostlab_DedMoroZ)
 
@@ -16,9 +16,9 @@ AI와 함께 설계하고 분석하며, 실험과 판단은 사람이 합니다.
 
 | 편 | 주제 | 결과 폴더 | 측정부 |
 | --- | --- | --- | --- |
-| Report 001 | [그래픽카드를 바꾸면 (RTX 3070 → RTX 5070 Ti)](https://blog.naver.com/seraph7488/224487051256) · [레딧 토론(영문)](https://www.reddit.com/r/comfyui/comments/1y3ji29/) | `frostlab_results/Report 001` | v1.0 (3070), v1.1 (5070 Ti) |
-| Report 002 | [해상도만 키우면 (SD1.5, 512 → 1536)](https://blog.naver.com/seraph7488/224496721959) · [레딧 토론(영문)](https://www.reddit.com/r/comfyui/comments/1y991ua/) | `frostlab_results/Report 002` | v1.2 |
-| Report 003 | [비율만 바꾸면 (SD1.5, 픽셀 수 고정)](https://blog.naver.com/seraph7488/224505894021) | `frostlab_results/Report 003` | v1.2 |
+| Report 001 | [그래픽카드를 바꾸면 (RTX 3070 → RTX 5070 Ti)](https://blog.naver.com/frostlab_dedmoroz/224487051256) · [레딧 토론(영문)](https://www.reddit.com/r/comfyui/comments/1y3ji29/) | `frostlab_results/Report 001` | v1.0 (3070), v1.1 (5070 Ti) |
+| Report 002 | [해상도만 키우면 (SD1.5, 512 → 1536)](https://blog.naver.com/frostlab_dedmoroz/224496721959) · [레딧 토론(영문)](https://www.reddit.com/r/comfyui/comments/1y991ua/) | `frostlab_results/Report 002` | v1.2 |
+| Report 003 | [비율만 바꾸면 (SD1.5, 픽셀 수 고정)](https://blog.naver.com/frostlab_dedmoroz/224505894021) | `frostlab_results/Report 003` | v1.2 |
 
 ## 폴더 구조
 
