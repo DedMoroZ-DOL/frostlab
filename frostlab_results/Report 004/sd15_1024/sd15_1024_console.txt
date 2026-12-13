@@ -1,0 +1,501 @@
+# ComfyUI console log, collected by frostlab_bench 2.0
+
+===== 측정 시작 전 =====
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.011s total (created=0, skipped=479, total_paths=479)
+[INFO] Scan(('output',), full) done 0.013s: created=0 enriched=0 skipped=479
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=19 elapsed_ms=13 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=479
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+ 95%|█████████▌| 19/20 [00:01<00:00, 15.35it/s]
+100%|██████████| 20/20 [00:01<00:00, 14.61it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 20.53 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.023s total (created=0, skipped=480, total_paths=480)
+[INFO] Scan(('output',), full) done 0.031s: created=0 enriched=0 skipped=480
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=20 elapsed_ms=31 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=480
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.57it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.39it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.71 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.63it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.67it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.54it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.15it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.62it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.38it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.60 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.031s total (created=0, skipped=486, total_paths=486)
+[INFO] Scan(('output',), full) done 0.038s: created=0 enriched=0 skipped=486
+[INFO] [assets-event] seeder.scan_completed cpu_ms=0 created=0 dirs_listed_count=20 elapsed_ms=38 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=486
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.38it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.20it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.22it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.59 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.06it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.50it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.35it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.61 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.21it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=492, total_paths=492)
+[INFO] Scan(('output',), full) done 0.032s: created=0 enriched=0 skipped=492
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=20 elapsed_ms=32 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=492
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.13it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.52it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.16it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.37it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.09it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.17it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.010s total (created=0, skipped=495, total_paths=495)
+[INFO] Scan(('output',), full) done 0.012s: created=0 enriched=0 skipped=495
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=20 elapsed_ms=12 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=495
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+ 95%|█████████▌| 19/20 [00:01<00:00, 15.55it/s]
+100%|██████████| 20/20 [00:01<00:00, 14.50it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 2.40 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.18it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.22it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.61 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.26it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.09it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.32it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.039s total (created=0, skipped=500, total_paths=500)
+[INFO] Scan(('output',), full) done 0.042s: created=0 enriched=0 skipped=500
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=21 elapsed_ms=42 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=500
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.40it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.21it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.60 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.46it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.44it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 14.94it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.40it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.17it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.57 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 14.60it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.20it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.032s total (created=0, skipped=506, total_paths=506)
+[INFO] got prompt
+[INFO] Scan(('output',), full) done 0.039s: created=0 enriched=0 skipped=506
+[INFO] Asset seeder pausing
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=21 elapsed_ms=39 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=506
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.47it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.69 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.49it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.37it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.44it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.24it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.24it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.71it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== warmup =====
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.010s total (created=0, skipped=511, total_paths=511)
+[INFO] Scan(('output',), full) done 0.013s: created=0 enriched=0 skipped=511
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=21 elapsed_ms=13 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=511
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  6.41it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.19it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 5.06 seconds
+
+===== p0_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  6.40it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.96it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.91 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.035s total (created=0, skipped=513, total_paths=513)
+[INFO] Scan(('output',), full) done 0.042s: created=0 enriched=0 skipped=513
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=22 elapsed_ms=42 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=513
+
+===== p0_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.89it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.93it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.87 seconds
+
+===== p0_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.90it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.32it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.87 seconds
+
+===== p0_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.79it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.31it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.87 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.027s total (created=0, skipped=516, total_paths=516)
+[INFO] Scan(('output',), full) done 0.033s: created=0 enriched=0 skipped=516
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=22 elapsed_ms=33 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=516
+
+===== p0_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.60it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.95it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.88 seconds
+
+===== p1_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.93it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.96it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.91 seconds
+
+===== p1_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.85it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.26it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.87 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.034s total (created=0, skipped=519, total_paths=519)
+[INFO] Scan(('output',), full) done 0.037s: created=0 enriched=0 skipped=519
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=22 elapsed_ms=37 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=519
+
+===== p1_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.97it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.97it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.87 seconds
+
+===== p1_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.86it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.96it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.88 seconds
+
+===== p1_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  6.05it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.00it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.88 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=522, total_paths=522)
+[INFO] Scan(('output',), full) done 0.032s: created=0 enriched=0 skipped=522
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=22 elapsed_ms=32 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=522
+
+===== p2_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.88it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.31it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.92 seconds
+
+===== p2_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  6.40it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.96it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.90 seconds
+
+===== p2_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.79it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.31it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.89 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+
+===== p2_s1004 =====
+[INFO] Fast scan complete: 0.028s total (created=0, skipped=525, total_paths=525)
+[INFO] Scan(('output',), full) done 0.037s: created=0 enriched=0 skipped=525
+[INFO] [assets-event] seeder.scan_completed cpu_ms=0 created=0 dirs_listed_count=22 elapsed_ms=37 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=525
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  6.41it/s]
+100%|██████████| 20/20 [00:03<00:00,  6.32it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 4.00 seconds
+
+===== p2_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:03<00:00,  5.93it/s]
+100%|██████████| 20/20 [00:03<00:00,  5.94it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.88 seconds

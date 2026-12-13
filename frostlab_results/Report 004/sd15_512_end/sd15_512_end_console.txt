@@ -1,0 +1,489 @@
+# ComfyUI console log, collected by frostlab_bench 2.0
+
+===== 측정 시작 전 =====
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.027s total (created=0, skipped=539, total_paths=539)
+[INFO] Scan(('output',), full) done 0.034s: created=0 enriched=0 skipped=539
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=23 elapsed_ms=34 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=539
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.14s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.02s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.64 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=540, total_paths=540)
+[INFO] Scan(('output',), full) done 0.035s: created=0 enriched=0 skipped=540
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=23 elapsed_ms=35 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=540
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.14s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.09s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.64 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.030s total (created=0, skipped=541, total_paths=541)
+[INFO] Scan(('output',), full) done 0.039s: created=0 enriched=0 skipped=541
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=23 elapsed_ms=39 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=541
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.13s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.02s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.66 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=542, total_paths=542)
+[INFO] Scan(('output',), full) done 0.036s: created=0 enriched=0 skipped=542
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=23 elapsed_ms=36 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=542
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.15s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.09s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.65 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.041s total (created=0, skipped=543, total_paths=543)
+[INFO] Scan(('output',), full) done 0.047s: created=0 enriched=0 skipped=543
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=23 elapsed_ms=47 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=543
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.012s total (created=0, skipped=543, total_paths=543)
+[INFO] Scan(('output',), full) done 0.014s: created=0 enriched=0 skipped=543
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=23 elapsed_ms=14 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=543
+[INFO] got prompt
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\vae\\qwen_image_vae.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Found quantization metadata version 1
+[INFO] Using MixedPrecisionOps for text encoder
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\text_encoders\\qwen3vl_4b_fp8_scaled.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load Krea2TEModel_
+[INFO] Model Krea2TEModel_ prepared for dynamic VRAM loading. 4999MB Staged. 0 patches attached. Force pre-loaded 249 weights: 627 KB.
+[INFO] Found quantization metadata version 1
+[INFO] Detected mixed precision quantization
+[INFO] Using mixed precision operations
+[INFO] Native ops: int8_tensorwise, asym_w4a8_int8, nvfp4, convrot_w4a4, float8_e4m3fn, float8_e5m2, w6a8_int8, mxfp8 
+[INFO] model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[INFO] model_type FLUX
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\krea2_turbo_fp8_scaled.safetensors']
+[INFO] Requested to load Krea2
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.08s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.06it/s]
+
+[INFO] Requested to load WanVAE
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 13.31 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.040s total (created=0, skipped=544, total_paths=544)
+[INFO] Scan(('output',), full) done 0.047s: created=0 enriched=0 skipped=544
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=47 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=544
+[INFO] got prompt
+[INFO] Model Krea2TEModel_ prepared for dynamic VRAM loading. 4999MB Staged. 0 patches attached. Force pre-loaded 249 weights: 627 KB.
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.09s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.01s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 10.81 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.041s total (created=0, skipped=545, total_paths=545)
+[INFO] Scan(('output',), full) done 0.048s: created=0 enriched=0 skipped=545
+[INFO] [assets-event] seeder.scan_completed cpu_ms=47 created=0 dirs_listed_count=24 elapsed_ms=48 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=545
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.30 seconds
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.09s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.02it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.39 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.043s total (created=0, skipped=547, total_paths=547)
+[INFO] Scan(('output',), full) done 0.051s: created=0 enriched=0 skipped=547
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=51 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=547
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.33 seconds
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.35 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.028s total (created=0, skipped=549, total_paths=549)
+[INFO] Scan(('output',), full) done 0.037s: created=0 enriched=0 skipped=549
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=37 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=549
+[INFO] got prompt
+[INFO] Model Krea2TEModel_ prepared for dynamic VRAM loading. 4999MB Staged. 0 patches attached. Force pre-loaded 249 weights: 627 KB.
+[INFO] 0 models unloaded.
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 10.80 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.038s total (created=0, skipped=550, total_paths=550)
+[INFO] Scan(('output',), full) done 0.041s: created=0 enriched=0 skipped=550
+[INFO] [assets-event] seeder.scan_completed cpu_ms=47 created=0 dirs_listed_count=24 elapsed_ms=41 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=550
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.35 seconds
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.11s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.35 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.034s total (created=0, skipped=552, total_paths=552)
+[INFO] Scan(('output',), full) done 0.046s: created=0 enriched=0 skipped=552
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=46 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=552
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.41 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.034s total (created=0, skipped=553, total_paths=553)
+[INFO] Scan(('output',), full) done 0.039s: created=0 enriched=0 skipped=553
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=24 elapsed_ms=39 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=553
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.10s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.49 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] got prompt
+[INFO] Asset seeder pausing
+[INFO] Model Krea2TEModel_ prepared for dynamic VRAM loading. 4999MB Staged. 0 patches attached. Force pre-loaded 249 weights: 627 KB.
+[INFO] 0 models unloaded.
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:08<00:00,  1.12s/it]
+100%|██████████| 8/8 [00:08<00:00,  1.01s/it]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Asset seeder resuming
+[INFO] Prompt executed in 11.49 seconds
+[INFO] Fast scan complete: 11.924s total (created=0, skipped=554, total_paths=554)
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] Asset seeder already running, skipping start
+[INFO] Scan queued (roots=('output',), phase=full)
+[INFO] Scan(('output',), full) done 11.928s: created=0 enriched=0 skipped=554
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=24 elapsed_ms=11928 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=11451 permission_denied=0 phase=full recovered_count=0 root=output skipped=554
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.090s total (created=0, skipped=555, total_paths=555)
+[INFO] Scan(('output',), full) done 0.135s: created=0 enriched=0 skipped=555
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=24 elapsed_ms=135 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=555
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.11s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.33 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.057s total (created=0, skipped=556, total_paths=556)
+[INFO] Scan(('output',), full) done 0.062s: created=0 enriched=0 skipped=556
+[INFO] [assets-event] seeder.scan_completed cpu_ms=0 created=0 dirs_listed_count=24 elapsed_ms=62 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=556
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.11s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.37 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] got prompt
+[INFO] Asset seeder pausing
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.11s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Asset seeder resuming
+[INFO] Prompt executed in 9.40 seconds
+[INFO] Fast scan complete: 9.418s total (created=0, skipped=557, total_paths=557)
+[INFO] Scan(('output',), full) done 9.422s: created=0 enriched=0 skipped=557
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=9422 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=9322 permission_denied=0 phase=full recovered_count=0 root=output skipped=557
+[INFO] got prompt
+[INFO] Model Krea2 prepared for dynamic VRAM loading. 12530MB Staged. 0 patches attached. Force pre-loaded 160 weights: 2824 KB.
+100%|██████████| 8/8 [00:07<00:00,  1.11s/it]
+100%|██████████| 8/8 [00:07<00:00,  1.03it/s]
+
+[INFO] 0 models unloaded.
+[INFO] Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[INFO] Prompt executed in 9.43 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.044s total (created=0, skipped=559, total_paths=559)
+[INFO] Scan(('output',), full) done 0.051s: created=0 enriched=0 skipped=559
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=24 elapsed_ms=51 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=559
+
+===== warmup =====
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.011s total (created=0, skipped=559, total_paths=559)
+[INFO] Scan(('output',), full) done 0.013s: created=0 enriched=0 skipped=559
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=24 elapsed_ms=13 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=559
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+ 95%|█████████▌| 19/20 [00:01<00:00, 15.12it/s]
+100%|██████████| 20/20 [00:01<00:00, 13.89it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 3.26 seconds
+
+===== p0_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 13.33it/s]
+100%|██████████| 20/20 [00:01<00:00, 12.52it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.95 seconds
+
+===== p0_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 12.59it/s]
+100%|██████████| 20/20 [00:01<00:00, 12.40it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.89 seconds
+
+===== p0_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.15it/s]
+100%|██████████| 20/20 [00:01<00:00, 13.56it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.76 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.027s total (created=0, skipped=563, total_paths=563)
+[INFO] Scan(('output',), full) done 0.035s: created=0 enriched=0 skipped=563
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=25 elapsed_ms=35 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=563
+
+===== p0_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 14.99it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p0_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.35it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.35it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.57 seconds
+
+===== p1_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.52it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.35it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.59 seconds
+
+===== p1_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.38it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.22it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p1_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.52it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.43it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p1_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.63it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.51it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=569, total_paths=569)
+[INFO] Scan(('output',), full) done 0.035s: created=0 enriched=0 skipped=569
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=25 elapsed_ms=35 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=569
+
+===== p1_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.96it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+
+===== p2_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.49it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.34it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.60 seconds
+
+===== p2_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.44it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.48it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+
+===== p2_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.96it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.54it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+
+===== p2_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.32it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.12it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.57 seconds
+
+===== p2_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.17it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.32it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.032s total (created=0, skipped=575, total_paths=575)
+[INFO] Scan(('output',), full) done 0.038s: created=0 enriched=0 skipped=575
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=25 elapsed_ms=38 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=575

@@ -1,0 +1,498 @@
+# ComfyUI console log, collected by frostlab_bench 2.0
+
+===== 측정 시작 전 =====
+** ComfyUI-Manager config path:
+ 
+%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\user\__manager\config.ini
+
+** Log path:
+ 
+%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\user\comfyui.log
+
+[INFO] [PRE] ComfyUI-Manager
+[INFO] Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[INFO] Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[INFO] Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[INFO] Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[INFO] Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[INFO] Checkpoint files will always be loaded safely.
+[INFO] Total VRAM 16276 MB, total RAM 32679 MB
+[INFO] pytorch version: 2.12.1+cu130
+[INFO] Set vram state to: NORMAL_VRAM
+[INFO] Device: cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync
+[INFO] Using async weight offloading with 2 streams
+[INFO] Enabled pinned memory 13071.0
+[INFO] Using pytorch attention
+[INFO] aimdo: src-win/cuda-detour.c:38:INFO:aimdo_setup_hooks: installing 6 hooks
+[INFO] aimdo: src/control.c:269:INFO:comfy-aimdo NVML pressure enabled
+[INFO] aimdo: src-win/shmem-detect.c:76:INFO:comfy-aimdo DXCore adapter match: NVIDIA GeForce RTX 5070 Ti runtime_luid=00000000:00009db7
+[INFO] aimdo: src-win/shmem-detect.c:112:INFO:comfy-aimdo WDDM adapter match: NVIDIA GeForce RTX 5070 Ti runtime_luid=00000000:00009db7 dxgi_luid=00000000:00009db7
+[INFO] aimdo: src/control.c:284:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 5070 Ti (VRAM: 16275 MB)
+[INFO] DynamicVRAM support detected and enabled
+[INFO] Python version: 3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]
+[INFO] ComfyUI version: 0.45.5
+[INFO] comfy-aimdo version: 0.6.0
+[INFO] comfy-kitchen version: 0.2.41
+[INFO] comfyui-frontend-package version: 1.61.16
+[INFO] comfyui-workflow-templates version: 0.11.110
+[INFO] comfyui-embedded-docs version: 0.5.16
+[INFO] comfy-aimdo version: 0.6.0
+[INFO] comfy-kitchen version: 0.2.41
+[INFO] [Prompt Server] web root: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static
+[INFO] [assets-event] assets.enabled hashing_enabled=false
+[INFO] [START] ComfyUI-Manager
+[ComfyUI-Manager] Using GitPython backend
+
+[INFO] [ComfyUI-Manager] network_mode: public
+[WARNING] [ComfyUI-Manager] The matrix sharing feature has been disabled because the `matrix-nio` dependency is not installed.
+	To use this feature, please run the following command:
+	%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Scripts\python.exe -m pip install matrix-nio
+
+[INFO] No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[INFO] 
+Import times for custom nodes:
+[INFO]    0.0 seconds: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\custom_nodes\websocket_image_save.py
+[INFO] 
+[INFO] Context impl SQLiteImpl.
+[INFO] Will assume non-transactional DDL.
+[INFO] Seeder start (roots=('models', 'input', 'output'), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full
+[INFO] Background asset scan initiated for models, input, output
+[INFO] [assets-event] seeder.marked_missing count=0 stage=pruning
+[INFO] Asset scan [models] directory: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\models
+[INFO] Asset scan [input] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input']
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.096s total (created=0, skipped=513, total_paths=513)
+[INFO] Scan(('models', 'input', 'output'), full) done 0.114s: created=0 enriched=0 skipped=513
+[INFO] [assets-event] seeder.scan_completed cpu_ms=62 created=0 dirs_listed_count=21 elapsed_ms=114 enrich_failed=0 enriched=0 files_statted_count=513 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 skipped=513
+[INFO] Using RAM pressure cache.
+[INFO] ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[INFO] Starting server
+
+[INFO] To see the GUI go to: http://127.0.0.1:8188
+[ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\standalone-env\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\standalone-env\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+[INFO] The local agent runs comfy-agent-go 0.2.1 (%USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\comfy_agent_go\_bin\comfy-agent.exe).
+[INFO] [agent-event] agent_starting agent_version=0.2.1 attempt=1 python_arch=amd64 python_version=3.13.12
+[INFO] Seeder start (roots=('models', 'input', 'output'), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full
+[INFO] Asset scan [models] directory: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\models
+[INFO] Asset scan [input] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input']
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.268s total (created=0, skipped=513, total_paths=513)
+[INFO] Scan(('models', 'input', 'output'), full) done 0.281s: created=0 enriched=0 skipped=513
+[INFO] [assets-event] seeder.scan_completed cpu_ms=62 created=0 dirs_listed_count=21 elapsed_ms=281 enrich_failed=0 enriched=0 files_statted_count=513 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 skipped=513
+[INFO] [comfy-agent] {"level":"info","endpoint":"https://cloud.comfy.org/api/agent/llm/v1/traces","content":false,"failure_text":true,"time":"2026-12-11T11:17:17+09:00","message":"telemetry: exporting traces"}
+[INFO] [comfy-agent] {"level":"info","step":"open data dir","step_id":"open_data_dir","expected":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"open data dir","outcome":"ok","duration_ms":23,"time":"2026-12-11T11:17:17+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=open_data_dir outcome=ok duration_ms=23
+[INFO] [comfy-agent] {"level":"info","step":"find ComfyUI","step_id":"find_comfyui","expected":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"find ComfyUI","outcome":"ok","duration_ms":11,"time":"2026-12-11T11:17:17+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=find_comfyui outcome=ok duration_ms=11
+[INFO] [comfy-agent] {"level":"info","path":"%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI","node_trees":["%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\custom_nodes"],"found_by":"AGENT_COMFY_PATH","comfy_url":"http://127.0.0.1:8188","time":"2026-12-11T11:17:17+09:00","message":"ComfyUI install"}
+[INFO] [comfy-agent] {"level":"info","step":"find Node","step_id":"find_node","expected":360000,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","node":"%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\.venv\\Lib\\site-packages\\comfy_agent_node\\_bin\\node.exe","node_version":"v22.23.2","time":"2026-12-11T11:17:17+09:00","message":"Node for the document host"}
+[INFO] [agent-event] node_found node_version=v22.23.2
+[INFO] [comfy-agent] {"level":"info","step":"find Node","outcome":"ok","duration_ms":26,"time":"2026-12-11T11:17:17+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=find_node outcome=ok duration_ms=26
+[INFO] [comfy-agent] {"level":"info","step":"sandbox config","step_id":"sandbox_config","expected":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"sandbox config","outcome":"ok","duration_ms":143,"time":"2026-12-11T11:17:17+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=sandbox_config outcome=ok duration_ms=143
+[INFO] [comfy-agent] {"level":"info","step":"egress proxy","step_id":"egress_proxy","expected":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [agent-event] startup_step step=egress_proxy outcome=ok duration_ms=0
+[INFO] [comfy-agent] {"level":"info","step":"egress proxy","outcome":"ok","duration_ms":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step finished"}
+[INFO] [comfy-agent] {"level":"info","step":"sandbox grants","step_id":"sandbox_grants","expected":0,"time":"2026-12-11T11:17:17+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"debug","error":"open \"C:\\\\Users\" for WRITE_DAC: Access is denied.","dir":"C:\\Users","time":"2026-12-11T11:17:17+09:00","message":"windows appcontainer: could not grant traverse on an ancestor"}
+[INFO] [comfy-agent] {"level":"debug","error":"open \"C:\\\\\" for WRITE_DAC: Access is denied.","dir":"C:\\","time":"2026-12-11T11:17:17+09:00","message":"windows appcontainer: could not grant traverse on an ancestor"}
+[WARNING] [comfy-agent] {"level":"warn","dirs":["C:\\Users","C:\\"],"sid":"S-1-15-2-4218668164-4289545743-1277252568-3720549291-2968218060-340810539-1673168225","time":"2026-12-11T11:17:17+09:00","message":"windows appcontainer: the sandbox cannot traverse these folders above its grants, so programs that check every folder of a path fail below them with \"Access is denied\": cmd's dir, cd /d to a full path, and git creating .git\\refs (clone, fetch, commit); programs that open a path directly still work. Run `comfy-agent __sandbox-setup` once as administrator to grant them; a machine set up by an older build needs it again, since that setup granted them only to the old ComfyAgent.Sandbox identity"}
+[INFO] [comfy-agent] {"level":"info","granted":6,"wanted":6,"duration_ms":1,"time":"2026-12-11T11:17:17+09:00","message":"windows appcontainer: sandbox grants applied"}
+[INFO] [comfy-agent] {"level":"info","step":"sandbox grants","outcome":"ok","duration_ms":2190,"time":"2026-12-11T11:17:19+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=sandbox_grants outcome=ok duration_ms=2190
+[INFO] [comfy-agent] {"level":"info","comfy_url":"http://127.0.0.1:8188","assets":"enabled","time":"2026-12-11T11:17:19+09:00","message":"ComfyUI asset system"}
+[INFO] [comfy-agent] {"level":"info","step":"read node catalog from ComfyUI","step_id":"object_info","expected":600000,"time":"2026-12-11T11:17:19+09:00","message":"startup step started"}
+[INFO] Seeder start (roots=('models', 'input', 'output'), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full
+[INFO] Asset scan [models] directory: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\models
+[INFO] Asset scan [input] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input']
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.163s total (created=0, skipped=513, total_paths=513)
+[INFO] Scan(('models', 'input', 'output'), full) done 0.171s: created=0 enriched=0 skipped=513
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=21 elapsed_ms=171 enrich_failed=0 enriched=0 files_statted_count=513 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 skipped=513
+[INFO] [comfy-agent] {"level":"info","step":"read node catalog from ComfyUI","outcome":"ok","duration_ms":305,"time":"2026-12-11T11:17:20+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=object_info outcome=ok duration_ms=305
+[INFO] [comfy-agent] {"level":"info","step":"load knowledge","step_id":"knowledge","expected":0,"time":"2026-12-11T11:17:20+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"load knowledge","outcome":"ok","duration_ms":917,"time":"2026-12-11T11:17:21+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=knowledge outcome=ok duration_ms=917
+[INFO] [comfy-agent] {"level":"info","step":"import comfy CLI skills","step_id":"cli_skills","expected":0,"time":"2026-12-11T11:17:21+09:00","message":"startup step started"}
+[WARNING] [comfy-agent] {"level":"warn","max_packs":16,"reason":"too_many_packs","time":"2026-12-11T11:17:28+09:00","message":"comfy CLI skill import: pack limit reached; skipping the rest"}
+[INFO] [comfy-agent] {"level":"info","imported":16,"skipped":7,"listed":23,"time":"2026-12-11T11:17:28+09:00","message":"comfy CLI skill import complete"}
+[INFO] [comfy-agent] {"level":"info","step":"import comfy CLI skills","outcome":"ok","duration_ms":7494,"time":"2026-12-11T11:17:28+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=cli_skills outcome=ok duration_ms=7494
+[WARNING] [comfy-agent] {"level":"warn","skill":"comfy-director","time":"2026-12-11T11:17:28+09:00","message":"comfy CLI skill import: this name is already a first-party pack; keeping the first-party one"}
+[INFO] [comfy-agent] {"level":"info","step":"detect environment","step_id":"detect_environment","expected":0,"time":"2026-12-11T11:17:28+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"detect environment","outcome":"ok","duration_ms":1321,"time":"2026-12-11T11:17:29+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=detect_environment outcome=ok duration_ms=1321
+[INFO] [comfy-agent] {"level":"info","step":"start document host","step_id":"document_host","expected":0,"time":"2026-12-11T11:17:29+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"debug","source":"doc-host","time":"2026-12-11T11:17:32+09:00","message":"doc-host listening on 127.0.0.1:50526 (schema_version=5)"}
+[INFO] [comfy-agent] {"level":"info","endpoint":"http://127.0.0.1:50526","pid":26976,"node":"%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\.venv\\Lib\\site-packages\\comfy_agent_node\\_bin\\node.exe","node_version":"v22.23.2","time":"2026-12-11T11:17:32+09:00","message":"doc host launched on loopback (local CRDT write path available)"}
+[INFO] [comfy-agent] {"level":"info","step":"start document host","outcome":"ok","duration_ms":2811,"time":"2026-12-11T11:17:32+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=document_host outcome=ok duration_ms=2811
+[INFO] [comfy-agent] {"level":"info","binary":"ffmpeg","time":"2026-12-11T11:17:32+09:00","message":"media tools unavailable: not installed"}
+[INFO] [comfy-agent] {"level":"info","step":"listen","step_id":"listen","expected":0,"time":"2026-12-11T11:17:32+09:00","message":"startup step started"}
+[INFO] [comfy-agent] {"level":"info","step":"listen","outcome":"ok","duration_ms":2,"time":"2026-12-11T11:17:32+09:00","message":"startup step finished"}
+[INFO] [agent-event] startup_step step=listen outcome=ok duration_ms=2
+[INFO] [comfy-agent] {"level":"info","port":50536,"health":"http://127.0.0.1:50536/health","data_dir":"%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\user\\__agent","version":"0.2.1","os":"windows","os_build":"10.0.26300 amd64","crdt":"on","stale_schema_reseed":"on","stale_schema_upgrade":"on","time":"2026-12-11T11:17:32+09:00","message":"comfy-agent ready"}
+[INFO] [comfy-agent] ⇨ http server started on 127.0.0.1:50536
+[INFO] [comfy-agent] {"level":"info","remote_ip":"127.0.0.1","host":"127.0.0.1:50536","method":"GET","uri":"/health","request_id":"","user_agent":"Python-urllib/3.13","status":200,"content_length":"","response_size":2075,"latency":5.2022,"time":"2026-12-11T11:17:32+09:00","message":"request"}
+[INFO] [agent-event] agent_started duration_ms=18053 agent_version=0.2.1 startup_ms=15406 crdt=on cli=override comfyui=found comfyui_found_by=explicit comfyui_match=match shell=on sandbox=appcontainer assets=enabled
+[INFO] Local agent ready on 127.0.0.1:50536 (pid 25676).
+[INFO] FETCH ComfyRegistry Data [DONE]
+[INFO] [ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+FETCH DATA from: %USERPROFILE%\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\user\__manager\cache\1514988643_custom-node-list.json
+
+ [DONE]
+
+[INFO] [ComfyUI-Manager] All startup tasks have been completed.
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.011s total (created=0, skipped=479, total_paths=479)
+[INFO] Scan(('output',), full) done 0.013s: created=0 enriched=0 skipped=479
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=19 elapsed_ms=13 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=479
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+ 95%|█████████▌| 19/20 [00:01<00:00, 15.35it/s]
+100%|██████████| 20/20 [00:01<00:00, 14.61it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 20.53 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.023s total (created=0, skipped=480, total_paths=480)
+[INFO] Scan(('output',), full) done 0.031s: created=0 enriched=0 skipped=480
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=20 elapsed_ms=31 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=480
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.57it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.39it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.71 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.63it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.67it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.54it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.15it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.62it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.38it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.60 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.031s total (created=0, skipped=486, total_paths=486)
+[INFO] Scan(('output',), full) done 0.038s: created=0 enriched=0 skipped=486
+[INFO] [assets-event] seeder.scan_completed cpu_ms=0 created=0 dirs_listed_count=20 elapsed_ms=38 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=486
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.38it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.20it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.22it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.59 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.06it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.50it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.35it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.61 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.21it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.026s total (created=0, skipped=492, total_paths=492)
+[INFO] Scan(('output',), full) done 0.032s: created=0 enriched=0 skipped=492
+[INFO] [assets-event] seeder.scan_completed cpu_ms=31 created=0 dirs_listed_count=20 elapsed_ms=32 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=492
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.13it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.52it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.16it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.37it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.09it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.17it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+
+===== warmup =====
+[INFO] Using RAM pressure cache.
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.010s total (created=0, skipped=495, total_paths=495)
+[INFO] Scan(('output',), full) done 0.012s: created=0 enriched=0 skipped=495
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=20 elapsed_ms=12 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=495
+[INFO] got prompt
+[INFO] model weight dtype torch.float16, manual cast: None
+[INFO] model_type EPS
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] Using pytorch attention in VAE
+[INFO] Using pytorch attention in VAE
+[INFO] VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[INFO] Model storage policy: fast_disk=True paths=['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\v1-5-pruned-emaonly-fp16.safetensors']
+[INFO] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[INFO] Requested to load SD1ClipModel
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Requested to load BaseModel
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+ 95%|█████████▌| 19/20 [00:01<00:00, 15.55it/s]
+100%|██████████| 20/20 [00:01<00:00, 14.50it/s]
+
+[INFO] Requested to load AutoencoderKL
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 2.40 seconds
+
+===== p0_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.18it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.22it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.61 seconds
+
+===== p0_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.26it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p0_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.09it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.28it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p0_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.42it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.32it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+[INFO] Fast scan complete: 0.039s total (created=0, skipped=500, total_paths=500)
+[INFO] Scan(('output',), full) done 0.042s: created=0 enriched=0 skipped=500
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=21 elapsed_ms=42 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=500
+
+===== p0_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.40it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.54 seconds
+
+===== p1_s1001 =====
+[INFO] got prompt
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.21it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.31it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.60 seconds
+
+===== p1_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.46it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.44it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.53 seconds
+
+===== p1_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 14.94it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.40it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+
+===== p1_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.17it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.57 seconds
+
+===== p1_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 14.60it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.20it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+[INFO] Seeder start (roots=('output',), phase=full)
+[INFO] [assets-event] seeder.scan_started phase=full root=output
+[INFO] Asset scan [output] directories: ['%USERPROFILE%\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output']
+
+===== p2_s1001 =====
+[INFO] Fast scan complete: 0.032s total (created=0, skipped=506, total_paths=506)
+[INFO] got prompt
+[INFO] Scan(('output',), full) done 0.039s: created=0 enriched=0 skipped=506
+[INFO] Asset seeder pausing
+[INFO] [assets-event] seeder.scan_completed cpu_ms=16 created=0 dirs_listed_count=21 elapsed_ms=39 enrich_failed=0 enriched=0 files_statted_count=0 hash_failed=0 missing_marked_count=0 paused_ms=0 permission_denied=0 phase=full recovered_count=0 root=output skipped=506
+[INFO] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached. Force pre-loaded 50 weights: 75 KB.
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.30it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.47it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.69 seconds
+
+===== p2_s1002 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.49it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.37it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds
+
+===== p2_s1003 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.44it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+
+===== p2_s1004 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.24it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.24it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.56 seconds
+
+===== p2_s1005 =====
+[INFO] got prompt
+[INFO] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached. Force pre-loaded 218 weights: 399 KB.
+100%|██████████| 20/20 [00:01<00:00, 15.71it/s]
+100%|██████████| 20/20 [00:01<00:00, 15.29it/s]
+
+[INFO] Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 91 KB.
+[INFO] Prompt executed in 1.55 seconds

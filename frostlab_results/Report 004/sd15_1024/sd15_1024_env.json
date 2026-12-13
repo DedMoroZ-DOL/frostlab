@@ -1,0 +1,59 @@
+{
+  "label": "sd15_1024",
+  "measured_at": "2026-12-11T11:28:22",
+  "bench_version": "2.0",
+  "adapter": "sd15",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "driver": "621.47",
+  "vram_total_mb": "16303",
+  "vram_used_before_mb": "3723",
+  "comfyui_version": "0.45.5",
+  "pytorch_version": "2.12.1+cu130",
+  "python_version": "3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]",
+  "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
+  "negative_prompt": "text, watermark",
+  "steps": 20,
+  "cfg": 8,
+  "sampler": "euler",
+  "scheduler": "normal",
+  "denoise": 1,
+  "resolution": "1024x1024",
+  "workflow_resolution": "512x512",
+  "prompts": [
+    "misty mountain lake at dawn, pine forest, soft light, highly detailed landscape",
+    "still life of ceramic teapot and lemons on a wooden table, window light, oil painting",
+    "empty library interior with tall bookshelves and a spiral staircase, warm lamps"
+  ],
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "warmup_prompt": "plain grey concrete wall, flat daylight, simple texture",
+  "warmup_seed": 999,
+  "script_sha256": "6c9ef6a2f5d5b7078ffa5893c8ddfba420b34f7eff4a89d43ff18aa6842d743e",
+  "workflow_sha256": "60ab6ad6318dd34ee70eaf6cd64f40f1ecfd5327c1f99718adfd8417f2f9f255",
+  "vram_used_idle_mb": "1674",
+  "first_run_sec": 5.059,
+  "first_run_status": "ok",
+  "first_run_segments": {
+    "queue_sec": 0.003,
+    "encode_sec": 0.153,
+    "llm_sec": "",
+    "sampling_sec": 4.233,
+    "decode_sec": 0.315,
+    "image_wh": "1024x1024"
+  },
+  "first_run_node_sec": {
+    "4111458898057371": 0.262,
+    "3999055575807825": 0.0,
+    "2877500794240621": 0.115,
+    "1329818900893202": 0.038,
+    "1819879294638552": 4.233,
+    "2745646824166597": 0.315,
+    "73699048336535": 0.092
+  },
+  "console_log": true
+}
