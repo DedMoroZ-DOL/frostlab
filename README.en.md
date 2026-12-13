@@ -19,6 +19,7 @@ Experiments are designed and analyzed together with AI; running the experiments 
 | Report 001 | [Changing the GPU (RTX 3070 → RTX 5070 Ti)](https://blog.naver.com/frostlab_dedmoroz/224487051256) · [Reddit discussion](https://www.reddit.com/r/comfyui/comments/1y3ji29/) | `frostlab_results/Report 001` | v1.0 (3070), v1.1 (5070 Ti) |
 | Report 002 | [Increasing only the resolution (SD1.5, 512 → 1536)](https://blog.naver.com/frostlab_dedmoroz/224496721959) · [Reddit discussion](https://www.reddit.com/r/comfyui/comments/1y991ua/) | `frostlab_results/Report 002` | v1.2 |
 | Report 003 | [Changing only the aspect ratio (SD1.5, same pixel count)](https://blog.naver.com/frostlab_dedmoroz/224505894021) | `frostlab_results/Report 003` | v1.2 |
+| Report 004 | [Changing the model (SD1.5 → Krea 2 Turbo)](https://blog.naver.com/frostlab_dedmoroz/224514282676) | `frostlab_results/Report 004` | v2.0 |
 
 ## Folder structure
 
@@ -26,6 +27,7 @@ Experiments are designed and analyzed together with AI; running the experiments 
 | --- | --- |
 | `frostlab_bench.py` | Working copy of the measurement script (keeps changing) |
 | `sd15_api.json` | Default SD1.5 workflow (ComfyUI Export API) |
+| `krea2_turbo_t2i_api.json` | Official Krea 2 Turbo template "Text to Image (Krea-2 Turbo)" (ComfyUI Export API, LoRA off) |
 | `CHANGELOG.md` | Script versions and revision history (Korean) |
 | `bench_versions/` | Preserved copy of each script version, with sha256 |
 | `run_versions/` | Preserved copies of each report's run files and how they were run |
@@ -40,6 +42,7 @@ The same workflow is run repeatedly under the same conditions through the ComfyU
 - Standard prompt set v1: 3 prompts (landscape, still life, interior) × seeds 1001–1005
 - The representative value is the median. A difference under 3% between two conditions is "no change", 3–5% is "borderline", and 5% or more is "changed"
 - Each result has an `env.json` recording the GPU, driver, ComfyUI and PyTorch versions, and the sha256 of the script and workflow (from v1.1)
+- From v2.0, only where inputs go differs per workflow (adapters `sd15`, `krea2`); the measurement itself is shared. The discarded warm-up run uses a prompt outside the measured set. Per-node timings, cached nodes, actual image size and the ComfyUI console log (user paths masked) are recorded for each image. Details in `CHANGELOG.md` (Korean)
 
 ## Requirements
 
@@ -52,7 +55,7 @@ Check these before trying to reproduce. If any is missing, the measurement won't
 | GPU | An NVIDIA GPU and `nvidia-smi`. GPU info is read at startup, so without it the script stops immediately |
 | ComfyUI | Must be running. Desktop, portable or manual install all work. The default address is `127.0.0.1:8188`; set `--server` if yours differs |
 | Python | Run it with the Python that ComfyUI uses (it includes `aiohttp`). System Python may fail because it lacks `aiohttp` |
-| Model | The checkpoint in the workflow, `v1-5-pruned-emaonly-fp16.safetensors`, must be in ComfyUI's `models/checkpoints` |
+| Model | SD1.5: `v1-5-pruned-emaonly-fp16.safetensors` in `models/checkpoints`. Krea 2 Turbo: `krea2_turbo_fp8_scaled.safetensors` (`models/diffusion_models`), `qwen3vl_4b_fp8_scaled.safetensors` (`models/text_encoders`), `qwen_image_vae.safetensors` (`models/vae`). The Krea 2 Turbo files can be downloaded from the model download dialog that appears when you open the ComfyUI template |
 | OS | Measured on Windows. Not tested on other operating systems |
 
 **Additional requirements when using the batch files (`run_*.bat`)**
@@ -64,11 +67,17 @@ Check these before trying to reproduce. If any is missing, the measurement won't
 
 ## Reproducing
 
-1. Start ComfyUI. Use the repository's `sd15_api.json` as the workflow. To use your own workflow, save one with a single KSampler via Workflow → Export (API).
+1. Start ComfyUI. Use the repository's `sd15_api.json` or `krea2_turbo_t2i_api.json` as the workflow. To use your own SD1.5-style workflow, save one with a single KSampler via Workflow → Export (API).
 2. Run the measurement script with ComfyUI's Python. With ComfyUI Desktop and this repository in the location above, that is:
 
 ```
 ..\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Scripts\python.exe frostlab_bench.py --gpu-label 5070ti --workflow sd15_api.json --out "my_results\5070ti"
+```
+
+For Krea 2 Turbo you must say whether prompt_enhance is on or off.
+
+```
+..\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Scripts\python.exe frostlab_bench.py --gpu-label krea2_on --workflow krea2_turbo_t2i_api.json --mode speed --prompt-enhance on --out "my_results\krea2_on"
 ```
 
 **Always point `--out` at a new folder.** The batch files in this repository and the commands in `run_versions` save results into the original results folders under `frostlab_results\Report NNN`, so running them as-is overwrites the original measurement results you downloaded.
@@ -79,7 +88,9 @@ Check these before trying to reproduce. If any is missing, the measurement won't
 | `--workflow` | (required) | Workflow saved with Export (API) |
 | `--mode` | `all` | `speed` (15-image speed test), `batch` (batch limits), `all` |
 | `--batches` | `1,2,4,8` | List of batch sizes to measure |
-| `--width`, `--height` | `512` | Measurement resolution (from v1.2) |
+| `--width`, `--height` | workflow value | Measurement resolution, sd15 only (from v1.2; default is the workflow's value from v2.0). krea2 uses the template's resolution selector and stops if these are given |
+| `--adapter` | `auto` | `sd15`, `krea2`, or `auto` (picked from the workflow) (from v2.0) |
+| `--prompt-enhance` | (required for krea2) | `on` or `off` (from v2.0) |
 | `--out` | `frostlab_results` | Results folder |
 
 Results depend on the GPU, driver, and ComfyUI / PyTorch versions. When comparing, also check the environment recorded in each results folder's `env.json`.
