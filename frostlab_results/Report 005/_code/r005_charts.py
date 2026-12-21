@@ -73,9 +73,9 @@ T = {
   q_sub="같은 시드끼리 BF16 그림과의 픽셀 평균 차이(0~255, 15장 평균) · 아래쪽일수록 BF16에 가까움",
   q_x="샘플링 시간 중앙값 (초)", q_y="BF16과의 픽셀 차이", q_ref="BF16",
   g_title="5070 Ti에서는 MXFP8·NVFP4가 FP8 Scaled보다 느리지 않았습니다",
-  g_sub="FP8 Scaled 시간을 1로 둔 비율 · 4060 Ti·5090은 다른 분들이 공개한 값을 환산(측정 방법·환경이 다름)",
-  g_y="FP8 Scaled 대비 시간", mine="RTX 5070 Ti (내 PC, 샘플링)",
-  g4060="RTX 4060 Ti 16GB (샘플링)", g5090="RTX 5090 (한 장 전체)"),
+  g_sub="샘플링 시간, FP8 Scaled를 1로 둔 비율 · 4060 Ti는 Krea 2 Turbo Formats Benchmark(Merserk, CC BY 4.0) 공개값을 환산, 측정 방법이 다름",
+  g_y="FP8 Scaled 대비 시간", mine="RTX 5070 Ti (내 PC)",
+  g4060="RTX 4060 Ti 16GB"),
  "en": dict(
   time_title="INT8 ConvRot was fastest: 40% less sampling time than FP8 Scaled",
   time_sub="Krea 2 Turbo, 1024×1024, 8 steps · median sampling time (15 images) · RTX 5070 Ti",
@@ -87,9 +87,9 @@ T = {
   q_sub="Mean pixel difference from the BF16 image with the same seed (0–255, 15 images) · lower = closer to BF16",
   q_x="Median sampling time (s)", q_y="Pixel difference from BF16", q_ref="BF16",
   g_title="On the 5070 Ti, MXFP8 and NVFP4 were no slower than FP8 Scaled",
-  g_sub="Time relative to FP8 Scaled = 1 · 4060 Ti and 5090 values converted from other people's published results (different methods)",
-  g_y="Time vs FP8 Scaled", mine="RTX 5070 Ti (my PC, sampling)",
-  g4060="RTX 4060 Ti 16GB (sampling)", g5090="RTX 5090 (full image)"),
+  g_sub="Sampling time relative to FP8 Scaled = 1 · 4060 Ti: converted from Krea 2 Turbo Formats Benchmark (Merserk, CC BY 4.0), different methods",
+  g_y="Time vs FP8 Scaled", mine="RTX 5070 Ti (my PC)",
+  g4060="RTX 4060 Ti 16GB"),
 }
 
 def frame(ax):
@@ -163,28 +163,29 @@ for lang, t in T.items():
     frame(ax)
     fig.savefig(f"{OUT}/r005_quality{sfx}.png"); plt.close(fig)
 
-    # 4. three GPUs (relative time)
-    other = {"4060": {"int8": 12.417/19.503, "mxfp8": 31.929/19.503, "nvfp4": 24.925/19.503, "bf16": 25.783/19.503},
-             "5090": {"int8": 2.56/3.91, "mxfp8": 4.07/3.91, "nvfp4": 3.29/3.91, "bf16": 4.84/3.91}}
+    # 4. two GPUs (relative sampling time)
+    # RTX 4060 Ti: Krea 2 Turbo Formats Benchmark Contributors (Merserk), CC BY 4.0,
+    # https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark
+    # Their published sampling times (s) converted to ratios to their FP8 Scaled.
+    other = {"4060": {"int8": 12.417/19.503, "mxfp8": 31.929/19.503, "nvfp4": 24.925/19.503, "bf16": 25.783/19.503}}
     o4 = ["int8", "mxfp8", "nvfp4", "bf16"]
     fig, ax = plt.subplots(figsize=(10, 5.4), dpi=150)
     fig.subplots_adjust(left=0.09, right=0.97, top=0.76, bottom=0.12)
     head(fig, t, t["g_title"], t["g_sub"])
-    x = np.arange(len(o4)); w = 0.26
+    x = np.arange(len(o4)); w = 0.34
     ser = [(t["g4060"], [other["4060"][k] for k in o4], LGREY),
-           (t["g5090"], [other["5090"][k] for k in o4], GREY),
            (t["mine"], [D[k]["ratio"] for k in o4], ACC)]
     for j, (nm, vals, c) in enumerate(ser):
-        xs = x + (j - 1) * w
+        xs = x + (j - 0.5) * w
         ax.bar(xs, vals, w * 0.92, color=c, label=nm)
         for xi, v in zip(xs, vals):
-            ax.text(xi, v + 0.03, f"{v:.2f}", ha="center", fontsize=9, color=TXT if j == 2 else TXT2)
+            ax.text(xi, v + 0.03, f"{v:.2f}", ha="center", fontsize=9, color=TXT if j == 1 else TXT2)
     ax.axhline(1, color=TXT2, lw=1, ls=(0, (3, 3)))
     ax.text(-0.5, 1.03, "FP8 Scaled = 1", ha="left", fontsize=9, color=TXT2)
     ax.set_xticks(x, [D[k]["name"] for k in o4], color=TXT)
     ax.set_ylabel(t["g_y"], color=TXT2); ax.set_ylim(0, 2.05)
     ax.yaxis.grid(True, color=GRID); ax.set_axisbelow(True)
-    ax.legend(frameon=False, loc="upper center", ncol=3, fontsize=9, bbox_to_anchor=(0.5, 1.02))
+    ax.legend(frameon=False, loc="upper center", ncol=2, fontsize=9, bbox_to_anchor=(0.5, 1.02))
     frame(ax); ax.spines["left"].set_visible(False)
     fig.savefig(f"{OUT}/r005_gpus{sfx}.png"); plt.close(fig)
 

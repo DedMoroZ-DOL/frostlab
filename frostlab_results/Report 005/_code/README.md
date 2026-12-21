@@ -13,7 +13,7 @@
 | run_smoketest_r005.bat | 확인 실행 (형식마다 예열 1장 + 1장, 결과는 `frostlab_results/_smoketest_r005`, 측정에 쓰지 않음) | `7dff66d49ab1dccfcf30190d6b35e4f55e2c355ea888cef5186afab80ec6c376` |
 | run_report005.bat | Report 005 본 측정 실행 파일 | `b0a796f9d1d8a0b85c82145e4b3169b52debb81cbaa758b62834315c8c6b2f6c` |
 | run_report005_bf16.bat | 덤: BF16 실행 파일 (시험 1장 뒤 계속할지 묻는다) | `99f9c6b8d0aaebaa8c2cfd153ec166859a3bb657d6ee1ede97da4ddda5965567` |
-| r005_charts.py | 그래프 4종(한국어·영어)과 figures/summary.json (Claude 작성) | `8c46fc184dbf68d347b89f8bc3c3fb8dd8ea04235612ed4f90401a5d762cdcbb` |
+| r005_charts.py | 그래프 4종(한국어·영어)과 figures/summary.json (Claude 작성) | `21cd871975cc515b6e9815f8c867f1f908c5bfd78a67a2db3bb14c4470eb1400` |
 | r005_grids.py | 프롬프트별 비교 그림 (형식 5 × 시드 5, Claude 작성) | `9ab7909d955a7d4bbe39fe00fa253a4b4c25a1cac261ea1fddf572bbcc49a761` |
 | r005_pixel_compare.py | 같은 그림 확인과 BF16과의 픽셀 차이 계산 (Claude 작성) | `b2f2b3386e2155a4af27ffb47c19dab6b18aba8262d64f4d479a08b91f0718ec` |
 
@@ -34,6 +34,12 @@
 - `r005_pixel_compare.py`는 PNG를 열어 RGB 값을 비교한다. PNG 안의 저장 정보 때문에 파일 크기는 몇 바이트씩 다르므로 파일이 아니라 픽셀을 비교한다.
 - FP8 Scaled 기준(2번)과 재측정(6번)의 같은 시드 15쌍은 모든 픽셀 값이 같았다. 확인 실행 그림(형식마다 풍경 시드 1001 한 장)도 본 측정의 같은 그림과 같았다.
 - BF16과의 차이는 같은 시드끼리 |픽셀 − BF16|의 평균(0~255)이다. "얼마나 다른가"이지 "얼마나 잘 그렸나"가 아니다.
+
+## 다른 카드 값의 출처
+
+`r005_gpus` 그래프의 RTX 4060 Ti 16GB 값은 Krea 2 Turbo Formats Benchmark Contributors(Merserk)의 "Krea 2 Turbo ComfyUI Format Fidelity Benchmark"에서 가져왔다. CC BY 4.0(https://creativecommons.org/licenses/by/4.0/)으로 공개된 자료다.
+https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark
+공개된 샘플링 시간(초)을 그쪽 FP8 Scaled 시간으로 나눠 비율로 바꿨다(`r005_charts.py`에 원래 숫자가 있다). 측정 방법과 환경이 다르므로 형식끼리의 순서만 비교한다.
 
 ## 실행 환경
 
