@@ -26,6 +26,7 @@ ComfyUI API로 같은 워크플로를 같은 조건에서 반복 실행하고,
   해상도
     sd15  : 워크플로에 저장된 값(512×512)이 기본. --width/--height로 바꿀 수 있다.
     krea2 : 템플릿의 해상도 선택기(1:1, 1메가픽셀, 8의 배수) 그대로. --width/--height를 주면 멈춘다.
+            --megapixels, --multiple로 선택기의 값만 바꿀 수 있다 (v2.1, 비율은 그대로).
             실제로 저장된 이미지 크기는 장마다 CSV에 기록한다.
   prompt_enhance (krea2만, 필수) : --prompt-enhance on 또는 off. 템플릿 기본값은 on.
 
@@ -64,8 +65,12 @@ try:
     import aiohttp
 except ImportError:
     sys.exit("aiohttp가 없습니다. ComfyUI의 .venv 파이썬으로 실행해 주세요.")
+try:
+    import psutil  # ComfyUI에 들어 있다. 없으면 RAM 칸만 비운다.
+except ImportError:
+    psutil = None
 
-BENCH_VERSION = "2.0"
+BENCH_VERSION = "2.1"
 
 # ── 고정 조건 (표준 프롬프트 세트 v1) ──────────────────────
 # 사람이 나오지 않는, 성격이 다른 세 장면. 세트를 바꾸면 v2로 따로 선언한다.
@@ -96,6 +101,14 @@ def smi(fields, gpu_index):
     return [x.strip() for x in out.split(",")]
 
 
+def ram_used_mb():
+    """PC 전체의 RAM 사용량(MB). ComfyUI만의 몫이 아니라 바탕화면 등 다른 프로그램도 들어 있다."""
+    if psutil is None:
+        return None
+    m = psutil.virtual_memory()
+    return round((m.total - m.available) / 1024 ** 2)
+
+
 def sha256_of(path):
     with open(path, "rb") as f:
         return hashlib.sha256(f.read()).hexdigest()
@@ -121,13 +134,13 @@ def png_size(data):
 
 
 class GpuMonitor(threading.Thread):
-    """생성 중 0.1초마다 nvidia-smi를 읽어 최대치를 기록."""
+    """생성 중 0.1초마다 nvidia-smi와 RAM 사용량을 읽어 최대치를 기록."""
 
     def __init__(self, gpu_index):
         super().__init__(daemon=True)
         self.gpu_index = gpu_index
         self.stop_evt = threading.Event()
-        self.peak = {"vram": None, "power": None, "temp": None}
+        self.peak = {"vram": None, "power": None, "temp": None, "ram": None}
 
     def run(self):
         while not self.stop_evt.is_set():
@@ -137,6 +150,12 @@ class GpuMonitor(threading.Thread):
                     v = to_float(v)
                     if v is not None and (self.peak[key] is None or v > self.peak[key]):
                         self.peak[key] = v
+            except Exception:
+                pass
+            try:
+                ram = ram_used_mb()
+                if ram is not None and (self.peak["ram"] is None or ram > self.peak["ram"]):
+                    self.peak["ram"] = ram
             except Exception:
                 pass
             time.sleep(0.1)
@@ -194,6 +213,8 @@ class Sd15Adapter:
         self.save_id = single_save(wf)
         if a.prompt_enhance is not None:
             sys.exit("--prompt-enhance는 krea2 워크플로에만 씁니다.")
+        if a.megapixels is not None or a.multiple is not None:
+            sys.exit("--megapixels/--multiple은 krea2 워크플로에만 씁니다. sd15는 --width/--height를 써 주세요.")
         lat = wf[self.lat_id]["inputs"]
         self.wf_res = f"{lat.get('width')}x{lat.get('height')}"
         self.W = a.width if a.width is not None else lat.get("width")
@@ -234,6 +255,7 @@ class Krea2Adapter:
 
     템플릿의 연결(스위치 · 텍스트 생성 · 해상도 선택기)은 건드리지 않고
     맨 앞의 값 노드(사용자 프롬프트, prompt_enhance 스위치)와 KSampler 시드만 바꾼다.
+    --megapixels/--multiple을 주면 해상도 선택기의 그 값도 바꾼다.
     """
 
     name = "krea2"
@@ -267,10 +289,16 @@ class Krea2Adapter:
         self.res_ids = nodes_of(wf, "ResolutionSelector")
 
         if a.width is not None or a.height is not None:
-            sys.exit("krea2는 템플릿의 해상도 선택기(기본값)로 잽니다. --width/--height를 빼 주세요.")
+            sys.exit("krea2는 템플릿의 해상도 선택기로 잽니다. --width/--height 대신 --megapixels를 써 주세요.")
         lat = wf[self.lat_id]["inputs"]
         if not (is_link(lat.get("width")) and is_link(lat.get("height"))):
             sys.exit("빈 잠재 이미지의 가로·세로가 해상도 선택기와 연결되어 있지 않습니다.")
+        self.res_override = {k: v for k, v in (("megapixels", a.megapixels), ("multiple", a.multiple))
+                             if v is not None}
+        if self.res_override:
+            if len(self.res_ids) != 1:
+                sys.exit(f"ResolutionSelector 노드가 {len(self.res_ids)}개입니다. 1개여야 합니다.")
+            wf[self.res_ids[0]]["inputs"].update(self.res_override)
         if a.prompt_enhance is None:
             sys.exit("krea2는 --prompt-enhance on 또는 off를 꼭 적어 주세요. (템플릿 기본값은 on)")
         self.enhance = a.prompt_enhance == "on"
@@ -305,6 +333,7 @@ class Krea2Adapter:
             "denoise": ks.get("denoise"),
             "resolution": "템플릿 해상도 선택기 (실제 크기는 CSV image_wh)",
             "resolution_selector": {k: v for k, v in res.items() if not is_link(v)},
+            "resolution_override": self.res_override,  # 워크플로 파일의 값과 다르게 준 것 (없으면 {})
             "prompt_enhance": self.enhance,
             "lora": False,
             "text_generate": {k: v for k, v in tg.items() if not is_link(v)},
@@ -351,7 +380,7 @@ async def run_one(session, ws, base, client_id, workflow, ks_id, gpu_index):
     if "prompt_id" not in body:
         mon.stop()
         return dict(total_sec="", sampling_its="", peak_vram_mb="", peak_power_w="",
-                    peak_temp_c="", status="rejected",
+                    peak_temp_c="", peak_ram_mb="", status="rejected",
                     error=json.dumps(body, ensure_ascii=False)[:300]), None, {}
     pid = body["prompt_id"]
 
@@ -405,7 +434,7 @@ async def run_one(session, ws, base, client_id, workflow, ks_id, gpu_index):
         status = "oom"
     res = dict(total_sec=round(total, 3), sampling_its=round(its, 3) if its else "",
                peak_vram_mb=mon.peak["vram"], peak_power_w=mon.peak["power"],
-               peak_temp_c=mon.peak["temp"], status=status, error=err)
+               peak_temp_c=mon.peak["temp"], peak_ram_mb=mon.peak["ram"], status=status, error=err)
     timing = dict(
         queue_sec=round(t_exec_start - t0, 3) if t_exec_start else "",
         node_sec=node_sec, cached_nodes=cached,
@@ -516,7 +545,7 @@ FIELDS = ["gpu", "model", "prompt_enhance", "mode", "prompt_idx", "seed", "batch
           "total_sec", "sec_per_image", "sampling_its",
           "queue_sec", "encode_sec", "llm_sec", "sampling_sec", "decode_sec",
           "cached_nodes", "image_wh",
-          "peak_vram_mb", "peak_power_w", "peak_temp_c",
+          "peak_vram_mb", "peak_power_w", "peak_temp_c", "peak_ram_mb",
           "status", "error", "timestamp", "node_sec"]
 
 
@@ -565,6 +594,7 @@ async def main_async(a):
             "bench_version": BENCH_VERSION, "adapter": ad.name,
             "gpu": name, "driver": driver, "vram_total_mb": vram_total,
             "vram_used_before_mb": vram_before,
+            "ram_total_mb": round(psutil.virtual_memory().total / 1024 ** 2) if psutil else None,
             "comfyui_version": sysinfo.get("comfyui_version"),
             "pytorch_version": sysinfo.get("pytorch_version"),
             "python_version": sysinfo.get("python_version"),
@@ -588,6 +618,7 @@ async def main_async(a):
             await asyncio.sleep(2)
             # 모델을 내린 뒤의 VRAM 사용량 = 다른 프로그램(바탕화면, 모니터 등) 몫
             env["vram_used_idle_mb"] = smi("memory.used", a.gpu_index)[0]
+            env["ram_used_idle_mb"] = ram_used_mb()  # 같은 시점의 PC 전체 RAM 사용량
             print(f"[모델 내린 뒤 VRAM 사용량] {env['vram_used_idle_mb']}MB")
             warm, wx = await one(WARMUP_PROMPT, WARMUP_SEED, 1,
                                  f"frostlab/{label}/warmup", "warmup")
@@ -626,7 +657,7 @@ async def main_async(a):
                             print(f"  p{pi} s{s}: {r['total_sec']}초 "
                                   f"(인코딩 {x['encode_sec']} / LLM {x['llm_sec']} / "
                                   f"샘플링 {x['sampling_sec']} / 디코드 {x['decode_sec']}), "
-                                  f"{r['sampling_its']} it/s, VRAM {r['peak_vram_mb']}MB "
+                                  f"{r['sampling_its']} it/s, VRAM {r['peak_vram_mb']}MB RAM {r['peak_ram_mb']}MB "
                                   f"{x['image_wh']} [{r['status']}] {r['error']}")
                 ok = [r for r in rows if r["status"] == "ok"]
                 if ok:
@@ -659,7 +690,7 @@ async def main_async(a):
                         w.writerow(row)
                         f.flush()
                         print(f"  batch {b}: {r['total_sec']}초 (장당 {spi}초), "
-                              f"VRAM {r['peak_vram_mb']}MB {x['image_wh']} "
+                              f"VRAM {r['peak_vram_mb']}MB RAM {r['peak_ram_mb']}MB {x['image_wh']} "
                               f"[{r['status']}] {r['error']}")
                         if r["status"] != "ok":
                             print("  → 실패 지점 도달, 배치 측정 중단")
@@ -685,6 +716,10 @@ def main():
                     help="sd15만. 측정 해상도 가로 (기본: 워크플로 값)")
     ap.add_argument("--height", type=int, default=None,
                     help="sd15만. 측정 해상도 세로 (기본: 워크플로 값)")
+    ap.add_argument("--megapixels", type=float, default=None,
+                    help="krea2만. 해상도 선택기의 megapixels (기본: 워크플로 값 1)")
+    ap.add_argument("--multiple", type=int, default=None,
+                    help="krea2만. 해상도 선택기의 multiple (기본: 워크플로 값 8)")
     a = ap.parse_args()
     asyncio.run(main_async(a))
 

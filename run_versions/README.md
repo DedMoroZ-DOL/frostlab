@@ -10,6 +10,8 @@
 | Report 004 | 5070 Ti, SD1.5 대 Krea 2 Turbo 6회 (버리는 측정, SD1.5 512·1024, Krea 켬·끔, SD1.5 512 재측정) | `run_report004.bat` | `afdec86c87acb1e553e4cfa7c7a1f662561eb2fd28a43929d24016b3718948b8` | v2.0 |
 | Report 005 | 5070 Ti, Krea 2 Turbo 정밀도 6회 (버리는 측정, FP8 Scaled·INT8 ConvRot·MXFP8·NVFP4, FP8 Scaled 재측정) | `run_report005.bat` | `b0a796f9d1d8a0b85c82145e4b3169b52debb81cbaa758b62834315c8c6b2f6c` | v2.0 |
 | Report 005 | 5070 Ti, 덤: Krea 2 Turbo BF16 (시험 1장 뒤 계속할지 묻고 15장) | `run_report005_bf16.bat` | `99f9c6b8d0aaebaa8c2cfd153ec166859a3bb657d6ee1ede97da4ddda5965567` | v2.0 |
+| Report 006 | 5070 Ti, Krea 2 Turbo 해상도 11회 (버리는 측정, 1.0, 1.25·1.5·1.75·2.0을 각각 multiple 8·16, 1.0 재측정) | `run_report006.bat` | `cc2b7d3b8245d3493074510b9a391fddae451e598dfef73fb835810c42ae610d` | v2.1 |
+| Report 006 | 5070 Ti, 덤: 0.5·3.0·4.0 (버리는 측정, 4.0은 시험 1장 뒤 계속할지 묻고 15장) | `run_report006_extra.bat` | `5770fb34a4c61342b0c5553cb3cb74aba02d832275b79c4063a94a2b74e8c4b0` | v2.1 |
 
 배치 파일은 5070 Ti 측정부터 썼다.
 
@@ -18,6 +20,8 @@ Report 002·003은 실행 파일 하나로 같은 날 함께 쟀다(2026-11-28).
 Report 004(2026-12-11)부터 맨 앞에 버리는 측정이 있다. 그 결과는 `frostlab_results\_dryrun\report004_discard`에 따로 남기고 기준에 쓰지 않는다.
 
 Report 005(2026-12-19)는 본 측정 뒤 10분 쉬고 `run_report005_bf16.bat`을 따로 실행했다. 버리는 측정 결과는 `frostlab_results\_dryrun\report005_discard`에 있다. 본 측정 전 확인 실행(`run_smoketest_r005.bat`, 2026-12-16)은 결과를 쓰지 않아 여기 사본을 두지 않고 `Report 005\_code`에만 남겼다.
+
+Report 006(2026-12-26)은 본 측정 뒤 10분 쉬고 `run_report006_extra.bat`을 실행했다. 두 파일 모두 맨 앞에 버리는 측정이 있고, 같은 폴더(`frostlab_results\_dryrun\report006_discard`)에 저장해 덤의 것만 남아 있다. 끝에서 생성 이미지 매니페스트까지 만든다. 확인 실행 파일(`run_smoketest_r006.bat`, `run_smoketest_r006_m16.bat`)은 `Report 006\_code`에만 남겼다.
 
 ## 3070 측정 명령 (확인됨)
 

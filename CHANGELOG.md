@@ -15,6 +15,19 @@
 - 버전별 사본은 `bench_versions\frostlab_bench_vX.Y.py`로 보관한다. `frostlab_bench.py`는 작업용이라 계속 바뀐다. 새 버전을 만들면 사본을 추가하고 `SHA256SUMS.txt`에 해시를 적는다. 사본도 고치지 않는다.
 - 파일 이름을 바꿔도 sha256은 내용으로만 계산되므로 사본으로 실행해도 env.json의 `script_sha256`은 같다.
 
+## v2.1 (2026-12-22, Report 006부터)
+
+sha256: `743fa40f225dddf3073fef7ff2383737d0c67da832d6c77e518ac6f6cd352bd3`
+
+확정: 2026-12-22. 확인 실행(`run_smoketest_r006.bat`, multiple 8과 16, 각 6장)을 이 파일 그대로 돌려 통과했다. megapixels 1.0 그림(p0, 시드 1001)이 Report 005의 krea2_fp8s와 픽셀까지 같다.
+
+측정 방식은 v2.0과 같다. 시간 재는 구간, 모니터링 간격, 버리는 첫 측정, 중앙값은 그대로다.
+
+- 추가: `--megapixels`, `--multiple`(krea2만). 템플릿 해상도 선택기(ResolutionSelector)의 그 값만 바꾼다. 주지 않으면 워크플로 값 그대로다. 옵션 없이 돌리면 ComfyUI에 보내는 요청 16개(버리는 측정 1 + 측정 15)가 v2.0과 같음을 가짜 서버로 확인했다.
+- 추가(기록): RAM 최대치 `peak_ram_mb`(CSV), `ram_total_mb`·`ram_used_idle_mb`·`resolution_override`(env.json). RAM은 PC 전체 사용량이라 다른 프로그램 몫도 들어 있다. psutil이 없으면 비워 둔다.
+- 참고: 모니터링 한 바퀴에 RAM 읽기가 하나 더해졌다. 0.1초 쉬는 간격은 그대로다.
+- `workflow_sha256`은 파일의 해시다. 실제로 쓴 해상도 설정은 env.json의 `resolution_selector`와 CSV의 `image_wh`를 본다.
+
 ## v2.0 (2026-12-11, Report 004부터)
 
 sha256: `6c9ef6a2f5d5b7078ffa5893c8ddfba420b34f7eff4a89d43ff18aa6842d743e`
