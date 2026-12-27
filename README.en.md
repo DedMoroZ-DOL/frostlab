@@ -21,6 +21,7 @@ Experiments are designed and analyzed together with AI; running the experiments 
 | Report 003 | [Changing only the aspect ratio (SD1.5, same pixel count)](https://blog.naver.com/frostlab_dedmoroz/224505894021) | `frostlab_results/Report 003` | v1.2 |
 | Report 004 | [Changing the model (SD1.5 → Krea 2 Turbo)](https://blog.naver.com/frostlab_dedmoroz/224514282676) · [Reddit discussion](https://www.reddit.com/r/comfyui/comments/1yknm8k/) | `frostlab_results/Report 004` | v2.0 |
 | Report 005 | [Changing the precision format (Krea 2 Turbo, BF16 to NVFP4)](https://blog.naver.com/frostlab_dedmoroz/224523796104) · [Reddit discussion](https://www.reddit.com/r/comfyui/comments/1yq7nv0/) | `frostlab_results/Report 005` | v2.0 |
+| Report 006 | [Increasing the resolution (Krea 2 Turbo, 0.5 to 4 megapixels)](https://blog.naver.com/frostlab_dedmoroz/224532495511) | `frostlab_results/Report 006` | v2.1 |
 
 ## Folder structure
 
